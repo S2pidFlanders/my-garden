@@ -1,9 +1,9 @@
-MY GARDEN 0.4 — Instalação
-1. Na versão 0.3, exporta a cópia JSON (Definições > Exportar inventário JSON). Guarda-a localmente.
-2. Extrai este ZIP. Cria ou abre um repositório no GitHub (por exemplo my-garden). No plano gratuito, deve ser público para GitHub Pages.
-3. Envia os ficheiros extraídos diretamente para a raiz do repositório, não o ZIP. Não envies inventários JSON nem fotografias pessoais.
-4. Settings > Pages > Build and deployment > Source: Deploy from a branch > main > /(root) > Save.
-5. Abre o endereço HTTPS indicado pelo GitHub Pages no Chrome. Menu ⋮ > Instalar aplicação ou Adicionar ao ecrã principal.
-6. Mais > Definições > Restaurar inventário: escolhe o JSON da versão anterior.
-7. Zonas > Editar zona interior > Medir com bússola. Mantém o telefone horizontal, em retrato, apontado para fora. Inicia e fixa a orientação quando a leitura estiver estável. Se não houver leitura absoluta, usa os graus manuais.
-A aplicação guarda os dados no navegador deste endereço. Não sincroniza equipamentos. O service worker permite abrir a interface offline após o primeiro carregamento bem-sucedido; a meteorologia requer rede. As notificações dinâmicas em segundo plano e a IA fotográfica não estão implementadas; pode exportar lembretes estáticos .ics. O motor de rega é indicativo.
+MY GARDEN v0.5 — Atualização
+1. Exporta o JSON da versão anterior em Mais > Definições.
+2. No mesmo repositório, carrega os ficheiros extraídos e confirma o commit em main. Não publiques o JSON ou fotografias pessoais.
+3. Depois de o GitHub Pages publicar, fecha e abre a aplicação; atualiza a página se necessário. Em Mais deve aparecer v0.5.
+4. A chave de armazenamento mygarden-v1 mantém-se. Não desinstales nem apagues dados do site.
+5. Planta > Abrir ficha > Flower Care > Associar e ler sensor. Chrome Android, HTTPS, Bluetooth ativo e sensor próximo; fecha a app oficial.
+6. Leitura experimental, não testada com hardware real. Sem recolha automática em segundo plano. Limites de humidade opcionais por vaso; EC não mede nutrientes individuais.
+7. Catálogo local de 50 entradas (inclui grupos e géneros); cuidados gerais por grupo, não uma base botânica completa. Identificação fotográfica externa opcional via Pl@ntNet; não integrada.
+Fontes técnicas: https://developer.mozilla.org/en-US/docs/Web/API/Bluetooth/requestDevice ; https://github.com/ChrisScheffler/miflora/wiki/The-Basics ; https://github.com/vrachieru/xiaomi-flower-care-api ; https://www.rhs.org.uk/plants ; https://powo.science.kew.org/
