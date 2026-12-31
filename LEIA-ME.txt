@@ -1,9 +1,11 @@
-MY GARDEN v0.5 — Atualização
-1. Exporta o JSON da versão anterior em Mais > Definições.
-2. No mesmo repositório, carrega os ficheiros extraídos e confirma o commit em main. Não publiques o JSON ou fotografias pessoais.
-3. Depois de o GitHub Pages publicar, fecha e abre a aplicação; atualiza a página se necessário. Em Mais deve aparecer v0.5.
-4. A chave de armazenamento mygarden-v1 mantém-se. Não desinstales nem apagues dados do site.
-5. Planta > Abrir ficha > Flower Care > Associar e ler sensor. Chrome Android, HTTPS, Bluetooth ativo e sensor próximo; fecha a app oficial.
-6. Leitura experimental, não testada com hardware real. Sem recolha automática em segundo plano. Limites de humidade opcionais por vaso; EC não mede nutrientes individuais.
-7. Catálogo local de 50 entradas (inclui grupos e géneros); cuidados gerais por grupo, não uma base botânica completa. Identificação fotográfica externa opcional via Pl@ntNet; não integrada.
-Fontes técnicas: https://developer.mozilla.org/en-US/docs/Web/API/Bluetooth/requestDevice ; https://github.com/ChrisScheffler/miflora/wiki/The-Basics ; https://github.com/vrachieru/xiaomi-flower-care-api ; https://www.rhs.org.uk/plants ; https://powo.science.kew.org/
+MY GARDEN v0.6 — Sensor inteligente e catálogo ampliado
+1. Exporta o JSON da versão anterior em Mais > Definições. Não publiques o JSON ou fotografias pessoais.
+2. No mesmo repositório, carrega todos os ficheiros extraídos do ZIP e confirma o commit em main. A chave de armazenamento mygarden-v1 mantém-se.
+3. Depois de o GitHub Pages publicar, fecha e abre a aplicação; atualiza a página se necessário. Em Mais deve aparecer v0.6. Não apagues os dados do site.
+4. Abre uma ficha de planta > Flower Care > Ler sensor. A secção interpreta a leitura e o painel Hoje mostra as verificações de rega e alertas. As leituras das últimas 24 horas são usadas para a interpretação; medições manuais posteriores têm prioridade. A rega continua a exigir confirmação física do substrato.
+5. Configurar permite personalizar ambos os limites do sensor, por vaso. Sem calibração são usadas faixas experimentais por grupo, quando disponíveis. Não são limites validados por espécie nem percentagens de água volumétrica garantidas.
+6. A EC é comparada com medições anteriores de humidade e temperatura semelhantes, quando disponíveis. Não mede nutrientes individuais nem determina a dose de adubo. Luz e temperatura são instantâneas. Leituras antigas continuam no histórico de cuidados; até 120 medições estruturadas por sensor ficam na ficha (a partir desta versão e última leitura anterior).
+7. O catálogo local contém 258 entradas (espécies, géneros e cultivares), incluindo 34 peperómias. Os cuidados são perfis indicativos de cultivo; alguns nomes comerciais ou taxonómicos podem ter sinónimos. As espécies com ciclos particulares exigem confirmação manual.
+8. Recolha Bluetooth manual, sem execução automática em segundo plano. Não há identificação automática por imagem.
+9. Validação: 22 testes de lógica passaram. O teste integral em Chromium foi bloqueado pela política de acesso local do ambiente de desenvolvimento. O teste Bluetooth real da v0.6 fica por realizar; o protocolo que funcionou na v0.5 foi mantido.
+Fontes de cultivo: https://www.rhs.org.uk/plants/peperomia/how-to-grow-peperomia ; https://www.rhs.org.uk/plants/types/cacti-succulents/houseplants/growing-guide ; https://www.rhs.org.uk/plants/haworthia ; https://www.rhs.org.uk/plants/epiphyllum/growing-guide ; https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/fertilizing-and-watering-container-plants
