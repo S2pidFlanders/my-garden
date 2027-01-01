@@ -95,3 +95,21 @@ Sintaxe de app.js, botanical.js e sw.js: aprovada (Node). **36/36 testes de lóg
 
 ## 6. Parecer
 Entrega como candidata a versão estável. NC-001 e NC-002 corrigidas tecnicamente, ainda sujeitas a receção; NC-003 permanece aberta com mitigação significativa. A decisão de não preencher a meta indicativa de 2.000 com dados não verificados é uma opção de qualidade, não uma afirmação de conclusão do levantamento. Não aprovar a v0.7 como estável enquanto faltarem os ensaios reais ou houver falhas graves. Guardar os relatórios das versões anteriores; este documento é a revisão técnica da entrega v0.7, não substitui retroativamente a auditoria de receção anterior.
+
+
+## v0.7.1 — Auditoria técnica local (01/01/2027)
+
+Base: v0.7, SHAs Git dos seis ficheiros técnicos coincidentes com a versão publicada antes das alterações. AR-07-01 no repositório documenta receção.
+
+| Ensaio | Resultado | Método |
+|---|---|---|
+| Regressão v0.7 | 36/36 | Node, testes-v07.cjs |
+| Correções v0.7.1 | 28/28 | Node, testes-v071.cjs; Bluetooth simulado |
+| Interface | 17/17 | Chromium/Playwright, about:blank, recursos locais injetados, rede e armazenamento simulados |
+| Total | 81/81 | Sem equivalência a receção física |
+
+Interface: título longo e X em 320/360/390/430 CSS px; texto aumentado; registo de nome livre; associação de espécie com preservação de dados; alteração de zona e arquivo de leitura anterior; risco térmico e alternativas; cálculo/armazenamento de ângulo decimal; identificação do sensor e ausência de exceções.
+
+Referências adicionais: RHS Dracaena (https://www.rhs.org.uk/plants/dracaena/how-to-grow-dracaena), RHS Plants D. marginata (https://www.rhsplants.co.uk/plants/_/dracaena-marginata/classid.2000035885/sku.pl30000448/), SANBI Ceropegia (https://pza.sanbi.org/ceropegia-linearis-subsp-woodii), RHS Monstera (https://www.rhs.org.uk/plants/11192/monstera-deliciosa-f/details), RHS Peperomia (https://www.rhs.org.uk/plants/peperomia/how-to-grow-peperomia), RHS Echeveria (https://www.rhs.org.uk/plants/echeveria), MDN Web Bluetooth getDevices/requestDevice. As temperaturas são referências de cultivo, não limites letais.
+
+Limitações: getDevices não é universal; em alternativa, seleção explícita; o MAC manual não é lido do equipamento. A deduplicação entre IDs Bluetooth distintos não pode ser garantida sem identidade física confirmada. Geometria simplificada não mede a luz real no vaso. Dados térmicos ainda indisponíveis em muitas espécies; não inventar tolerâncias. Testes de rede e armazenamento reais, sensor físico, receção da pala e restantes BOT-05/06/07 e CSV pendentes. Não encerrar NC-002/004/005/006/007 antes da receção. NC-003 continua aberta.
