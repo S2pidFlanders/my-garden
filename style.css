@@ -2,3 +2,9 @@
 
 .speciesbox{grid-column:1/-1}.speciesresults{display:grid;gap:4px;margin:5px 0}.specieschoice{background:var(--bg);color:var(--ink);text-align:left;display:flex;flex-direction:column;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:8px}.specieschoice small{font-weight:400}.speciesbox details{margin-bottom:10px}.sensorgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.sensorgrid>div{background:var(--bg);border-radius:8px;padding:10px;display:grid;gap:4px}.sensorgrid b{font-size:20px}.sensorgrid b span{font-size:11px;font-weight:400}.sensorcard .row{margin:10px 0}
 .readingtable{border-collapse:collapse;width:100%;font-size:.82rem;margin-top:.7rem}.readingtable td,.readingtable th{padding:.45rem .35rem;text-align:left;border-bottom:1px solid #dfe4dc;white-space:nowrap}.sensorcard .notice{margin:.85rem 0}.sensorcard .task{padding:.55rem 0}.sensorcard details p{font-size:.9rem}.speciesresults{max-height:300px;overflow:auto}
+
+/* v0.7 — compact location feedback and readable botanical definitions */
+.location-advice{margin:12px 0;border-left:3px solid #8e9b90;padding:12px 14px}
+.location-advice.location-ok{border-left-color:#65885c}.location-advice.location-caution{border-left-color:#c49b4e}.location-advice.location-bad{border-left-color:#b56e5b}
+.location-advice p{margin:7px 0}.location-advice details{margin:6px 0}.location-advice summary{font-size:.9rem}
+dt{font-weight:650;margin-top:8px}dd{margin:2px 0 8px}#libraryResults{margin-top:12px}#histPreview{margin:12px 0}

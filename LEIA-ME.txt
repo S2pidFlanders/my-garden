@@ -1,11 +1,22 @@
-MY GARDEN v0.6 — Sensor inteligente e catálogo ampliado
-1. Exporta o JSON da versão anterior em Mais > Definições. Não publiques o JSON ou fotografias pessoais.
-2. No mesmo repositório, carrega todos os ficheiros extraídos do ZIP e confirma o commit em main. A chave de armazenamento mygarden-v1 mantém-se.
-3. Depois de o GitHub Pages publicar, fecha e abre a aplicação; atualiza a página se necessário. Em Mais deve aparecer v0.6. Não apagues os dados do site.
-4. Abre uma ficha de planta > Flower Care > Ler sensor. A secção interpreta a leitura e o painel Hoje mostra as verificações de rega e alertas. As leituras das últimas 24 horas são usadas para a interpretação; medições manuais posteriores têm prioridade. A rega continua a exigir confirmação física do substrato.
-5. Configurar permite personalizar ambos os limites do sensor, por vaso. Sem calibração são usadas faixas experimentais por grupo, quando disponíveis. Não são limites validados por espécie nem percentagens de água volumétrica garantidas.
-6. A EC é comparada com medições anteriores de humidade e temperatura semelhantes, quando disponíveis. Não mede nutrientes individuais nem determina a dose de adubo. Luz e temperatura são instantâneas. Leituras antigas continuam no histórico de cuidados; até 120 medições estruturadas por sensor ficam na ficha (a partir desta versão e última leitura anterior).
-7. O catálogo local contém 258 entradas (espécies, géneros e cultivares), incluindo 34 peperómias. Os cuidados são perfis indicativos de cultivo; alguns nomes comerciais ou taxonómicos podem ter sinónimos. As espécies com ciclos particulares exigem confirmação manual.
-8. Recolha Bluetooth manual, sem execução automática em segundo plano. Não há identificação automática por imagem.
-9. Validação: 22 testes de lógica passaram. O teste integral em Chromium foi bloqueado pela política de acesso local do ambiente de desenvolvimento. O teste Bluetooth real da v0.6 fica por realizar; o protocolo que funcionou na v0.5 foi mantido.
-Fontes de cultivo: https://www.rhs.org.uk/plants/peperomia/how-to-grow-peperomia ; https://www.rhs.org.uk/plants/types/cacti-succulents/houseplants/growing-guide ; https://www.rhs.org.uk/plants/haworthia ; https://www.rhs.org.uk/plants/epiphyllum/growing-guide ; https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/fertilizing-and-watering-container-plants
+MY GARDEN v0.7 — Botanical Library & Location Advisor
+Candidata a versão estável (01/01/2027) — requer auditoria de receção no telefone.
+
+ATUALIZAR
+1. Na v0.6, exporta um JSON em Mais > Definições. Guarda-o localmente, nunca no repositório público.
+2. Extrai o ZIP. No repositório GitHub my-garden, carrega todos os ficheiros da raiz do ZIP (incluindo botanical.js) para a raiz do ramo main e confirma o commit. Mantém o GitHub Pages como está. Os documentos Markdown são documentação; não são importados na aplicação.
+3. Após publicação, fecha e abre a aplicação; confirma v0.7 em Mais. Não apagues armazenamento do site para forçar uma atualização. A chave mygarden-v1 mantém-se. Se necessário, atualiza a página com ligação à internet.
+
+BIBLIOTECA E LOCALIZAÇÃO
+4. Mais > Biblioteca: pesquisa 492 entradas por nome comum, científico, cultivar ou sinónimo disponível. Fichas com fontes e nível de validação. Os nomes novos sem cuidados validados têm grupo Perfil botânico por validar (lembretes indicativos, sem valores automáticos de sensor nem adubação automática). A pesquisa não equivale à certificação taxonómica dos cultivares.
+5. Zonas > Editar: para cada janela, em Graus e notas, regista a altura angular do obstáculo à frente, a altura máxima visível por baixo da pala, e os ângulos bloqueados à esquerda/direita ao olhar para fora. Se não há obstáculos, usa 0, 90, 0, 0; em branco significa por medir. Em Condições adicionais, regista luz indireta junto ao vaso, horas observadas, temperatura e humidade do ar. O percurso solar é potencial geométrico, não medição real da luz no vaso.
+6. Ao criar/editar uma planta, escolhe a espécie e a zona. O alerta de compatibilidade é informativo, inclui possíveis alternativas e comparação do sol potencial no verão e inverno. Leituras pontuais do sensor são complementares, não exposição diária acumulada. A identificação fotográfica usa Google Lens externamente; confirmação manual.
+
+FLOWER CARE
+7. Ficha da planta > Flower Care > Ler sensor mantém o procedimento existente. Configurar permite personalizar os limites de humidade quando apropriado ao vaso.
+8. Importar histórico > Ler histórico Bluetooth (experimental). Fecha primeiro a app Flower Care, aproxima o telefone e seleciona o sensor correto. Não são enviados comandos de eliminação do histórico. Escolhe o intervalo em que o sensor estava nesse vaso e confirma apenas as medições correspondentes. A hora é reconstruída a partir do relógio interno do dispositivo. Se a leitura falhar ou for parcial, tenta CSV ou importa apenas o período confirmado.
+9. Importar CSV: usa o modelo timestamp,moisture,temperature,lux,ec. Datas ISO 8601 (preferencialmente com fuso) ou Unix, unidades %, °C, lux, µS/cm. São aceites vírgula ou ponto e vírgula como separador; para decimal com vírgula usa ponto e vírgula. Há alguns aliases de colunas; se o teu export tiver outro formato, adapta os cabeçalhos. O acesso direto à cloud da aplicação oficial não foi implementado. Não foi testado um ficheiro real exportado pelo WatchFlower.
+10. Histórico > Exportar CSV: consulta/exporta as medições da planta. Desassociar um sensor conserva as medições estruturadas ainda disponíveis na v0.6. Não recupera dados que versões anteriores já tenham eliminado. Importações históricas não substituem a leitura atual nem acionam uma rega automaticamente. Dados com a mesma identidade de sensor podem alimentar comparações históricas.
+11. Continua a exportar periodicamente o inventário JSON. A truncagem de 120 registos foi removida, mas a capacidade do armazenamento local do navegador não é ilimitada; a importação reverte se não conseguir guardar. Não publicar JSON, CSV pessoais ou fotografias.
+
+VALIDAÇÃO
+36 testes de lógica em Node e 11 verificações de interface em Chromium com armazenamento e rede simulados passaram. A navegação ao servidor local foi bloqueada pelo ambiente. Não foram validados Bluetooth físico, bússola Android, instalação PWA, atualização do service worker nem funcionamento offline real. A meta indicativa de 2.000 nomes não foi atingida; o catálogo e os cuidados continuam a ser melhorados. Consulta AUDITORIAS.md.
