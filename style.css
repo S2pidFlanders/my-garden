@@ -8,3 +8,6 @@
 .location-advice.location-ok{border-left-color:#65885c}.location-advice.location-caution{border-left-color:#c49b4e}.location-advice.location-bad{border-left-color:#b56e5b}
 .location-advice p{margin:7px 0}.location-advice details{margin:6px 0}.location-advice summary{font-size:.9rem}
 dt{font-weight:650;margin-top:8px}dd{margin:2px 0 8px}#libraryResults{margin-top:12px}#histPreview{margin:12px 0}
+
+/* v0.7.1 — mobile-safe modal titles and sensor identity */
+.modal-title{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:12px;margin-bottom:12px}.modal-title h2{min-width:0;overflow-wrap:anywhere;margin:0;padding-top:5px}.modal-close{width:44px;height:44px;min-height:44px;border-radius:50%;padding:0;display:grid;place-items:center;flex:none;background:var(--soft);color:var(--green);font-size:26px;line-height:1;font-weight:500}.sensor-id{font-size:13px;overflow-wrap:anywhere;background:var(--bg);border-radius:8px;padding:8px}.angle-form{margin:12px 0}.loc-criteria{display:grid;gap:7px;margin:10px 0}.loc-criterion{border-bottom:1px solid var(--line);padding:6px 0}.loc-criterion:last-child{border:0}.loc-criterion b{display:block}.loc-criterion p{margin:3px 0}.loc-compare{overflow-wrap:anywhere}.loc-compare .task{padding:9px 0}
